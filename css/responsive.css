@@ -19,8 +19,15 @@
         gap: 40px;
     }
     
-    .soluciones-grid {
+     .soluciones-grid {
         grid-template-columns: 1fr;
+        gap: 30px;
+        max-width: 700px;
+        margin: 50px auto 0;
+    }
+    
+    .solucion-card {
+        padding: 40px 35px;
     }
     
     .blog-grid {
@@ -141,9 +148,17 @@
         max-width: 120px;
     }
     
-    /* Soluciones Mobile */
+    
     .solucion-card {
-        padding: 40px 30px;
+        padding: 35px 30px;
+    }
+    
+    .solucion-card h3 {
+        font-size: 1.3rem;
+    }
+    
+    .solucion-card p {
+        font-size: 0.95rem;
     }
     
     /* Contacto Mobile */
@@ -168,4 +183,115 @@
         text-align: center;
     }
     
-   
+   @media (max-width: 1024px) {
+    .hero-content {
+        width: 60%;
+        margin-left: 40%;
+        padding-left: 40px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        background: 
+            linear-gradient(
+                to bottom,
+                transparent 0%,
+                transparent 40%,
+                rgba(6, 17, 53, 0.85) 60%,
+                rgba(6, 17, 53, 0.9) 100%
+            ),
+            url('../assets/hero-bg.png');
+        text-align: center;
+    }
+    
+    .hero-content {
+        width: 100%;
+        margin-left: 0;
+        padding-left: 20px;
+        padding-right: 20px;
+        text-align: center;
+    }
+    
+    .hero h1,
+    .hero .subtitle {
+        text-align: center;
+        max-width: 100%;
+    }
+    
+    .hero .btn-primary {
+        margin: 0 auto;
+        display: block;
+        width: fit-content;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        padding: 150px 0 80px;
+        min-height: 600px;
+    }
+    
+    .hero h1 {
+        font-size: 2rem;
+    }
+    
+    .hero .subtitle {
+        font-size: 1rem;
+    }
+     .solucion-card {
+        padding: 30px 25px;
+    }
+    
+    .solucion-card h3 {
+        font-size: 1.2rem;
+    }
+}
+
+
+/* Tablet */
+@media (max-width: 1024px) {
+    .expertos-header {
+        padding: 100px 0;
+        margin-bottom: 60px;
+    }
+    
+    .servicios-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+    }
+    
+    .servicio-img {
+        height: 250px;
+    }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .expertos-header {
+        padding: 80px 0;
+        margin-bottom: 50px;
+    }
+    
+    .servicios-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        max-width: 500px;
+        margin: 0 auto;
+    }
+    
+    .servicio-img {
+        height: 220px;
+    }
+}
+
+/* Small Mobile */
+@media (max-width: 480px) {
+    .expertos-header {
+        padding: 60px 0;
+    }
+    
+    .servicio-img {
+        height: 200px;
+    }
+}
