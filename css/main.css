@@ -132,9 +132,10 @@ p, span, a:not(.nav-menu a), li:not(.nav-menu li),
     letter-spacing: -0.3px;
 }
 
-/* Logo con LEMONMILK */
-.logo a {
-    font-family: 'LEMONMILK', 'Montserrat', sans-serif;
+/* Logo */
+
+.logo{
+        margin-top: 8px;
 }
 
 /* Labels del formulario con LEMONMILK */
@@ -266,18 +267,7 @@ section {
     align-items: center;
 }
 
-.logo a {
-    font-family: 'LEMONMILK', 'Montserrat', sans-serif;
-    font-size: 1.8rem;
-    font-weight: 600;
-    color: var(--primary-color);
-    text-decoration: none;
-    letter-spacing: -0.5px;
-}
 
-.logo a strong {
-    color: var(--secondary-color);
-}
 
 .nav-menu {
     display: flex;
@@ -855,25 +845,6 @@ section {
     margin-bottom: 40px;
 }
 
-.footer-logo a {
-    font-family: 'LEMONMILK', 'Montserrat', sans-serif;
-    font-size: 2rem;
-    font-weight: 600;
-    color: white;
-    text-decoration: none;
-    margin-bottom: 10px;
-    display: block;
-    letter-spacing: -0.5px;
-}
-
-.footer-logo a strong {
-    color: var(--secondary-color);
-}
-
-.footer-logo p {
-    opacity: 0.8;
-    font-size: 1rem;
-}
 
 .footer-contact h4, .footer-social h4 {
     font-size: 1.3rem;
